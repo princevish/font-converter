@@ -1,0 +1,65 @@
+{
+  "name": "@yourorg/font-converter-cli",
+  "version": "1.0.0",
+  "description": "A powerful CLI tool to convert WOFF and WOFF2 fonts to TTF format with recursive directory scanning support",
+  "main": "src/converter.js",
+  "bin": {
+    "font-converter": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test.js",
+    "start": "node bin/cli.js",
+    "prepare-publish": "node scripts/prepare-publish.js",
+    "prepublishOnly": "npm run prepare-publish",
+    "postinstall": "echo 'Font Converter CLI installed successfully! Run: font-converter --help'"
+  },
+  "keywords": [
+    "font",
+    "woff",
+    "woff2",
+    "ttf",
+    "converter",
+    "cli",
+    "font-conversion",
+    "web-fonts",
+    "typography",
+    "batch-conversion",
+    "recursive",
+    "cross-platform"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/font-converter-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/font-converter-cli/issues"
+  },
+  "homepage": "https://github.com/yourusername/font-converter-cli#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^14.0.1",
+    "fontkit": "^2.0.4",
+    "wawoff2": "^2.0.1"
+  },
+  "devDependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "preferGlobal": true
+}

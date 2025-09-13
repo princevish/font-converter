@@ -1,17 +1,17 @@
 {
-  "name": "@yourorg/font-converter-cli",
+  "name": "@princevish/font-converter-cli",
   "version": "1.0.0",
   "description": "A powerful CLI tool to convert WOFF and WOFF2 fonts to TTF format with recursive directory scanning support",
   "main": "src/converter.js",
   "bin": {
-    "font-converter": "./bin/cli.js"
+    "font-converter-cli": "./bin/cli.js"
   },
   "scripts": {
     "test": "node test.js",
     "start": "node bin/cli.js",
     "prepare-publish": "node scripts/prepare-publish.js",
     "prepublishOnly": "npm run prepare-publish",
-    "postinstall": "echo 'Font Converter CLI installed successfully! Run: font-converter --help'"
+    "postinstall": "echo 'Font Converter CLI installed successfully! Run: font-converter-cli --help'"
   },
   "keywords": [
     "font",
@@ -28,19 +28,19 @@
     "cross-platform"
   ],
   "author": {
-    "name": "Your Name",
-    "email": "your.email@example.com",
-    "url": "https://github.com/yourusername"
+    "name": "Prince Vishwakarma",
+    "email": "princevworld@gmail.com",
+    "url": "https://github.com/princevish"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/font-converter-cli.git"
+    "url": "https://github.com/princevish/font-converter-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/font-converter-cli/issues"
+    "url": "https://github.com/princevish/font-converter-cli/issues"
   },
-  "homepage": "https://github.com/yourusername/font-converter-cli#readme",
+  "homepage": "https://github.com/princevish/font-converter-cli#readme",
   "engines": {
     "node": ">=14.0.0",
     "npm": ">=6.0.0"

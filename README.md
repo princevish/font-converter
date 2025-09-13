@@ -20,19 +20,19 @@ A powerful command-line tool to convert WOFF and WOFF2 font files to TTF format 
 
 ```bash
 # Install globally from npm
-npm install -g @yourorg/font-converter-cli
+npm install -g @princevish/font-converter-cli
 
 # Or install locally for development
 npm install
 
 # Convert a single font file
-font-converter convert input.woff
+font-converter-cli convert input.woff
 
 # Batch convert with recursive search
-font-converter batch ./fonts --recursive --verbose
+font-converter-cli batch ./fonts --recursive --verbose
 
 # Get help
-font-converter --help
+font-converter-cli --help
 ```
 
 ## Installation
@@ -41,18 +41,18 @@ font-converter --help
 
 ```bash
 # Install globally from npm
-npm install -g @yourorg/font-converter-cli
+npm install -g @princevish/font-converter-cli
 
 # Verify installation
-font-converter --version
-font-converter --help
+font-converter-cli --version
+font-converter-cli --help
 ```
 
 ### Local Development Installation
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/font-converter-cli.git
+git clone https://github.com/princevish/font-converter-cli.git
 cd font-converter-cli
 
 # Install dependencies
@@ -79,32 +79,32 @@ npm link
 
 ```bash
 # Convert WOFF to TTF
-font-converter convert input.woff
+font-converter-cli convert input.woff
 
 # Convert WOFF2 to TTF
-font-converter convert input.woff2
+font-converter-cli convert input.woff2
 
 # Specify output file
-font-converter convert input.woff -o output.ttf
+font-converter-cli convert input.woff -o output.ttf
 
 # Enable verbose logging
-font-converter convert input.woff --verbose
+font-converter-cli convert input.woff --verbose
 ```
 
 #### Batch Convert Multiple Files
 
 ```bash
 # Convert all WOFF/WOFF2 files in a directory
-font-converter batch ./fonts
+font-converter-cli batch ./fonts
 
 # Specify output directory
-font-converter batch ./fonts -o ./converted
+font-converter-cli batch ./fonts -o ./converted
 
 # Search subdirectories recursively
-font-converter batch ./fonts -o ./converted --recursive
+font-converter-cli batch ./fonts -o ./converted --recursive
 
 # Enable verbose logging
-font-converter batch ./fonts --verbose
+font-converter-cli batch ./fonts --verbose
 ```
 
 ### Command Line Options
@@ -114,7 +114,7 @@ font-converter batch ./fonts --verbose
 Convert a single font file from WOFF or WOFF2 to TTF.
 
 ```bash
-font-converter convert <input> [options]
+font-converter-cli convert <input> [options]
 ```
 
 **Arguments:**
@@ -128,13 +128,13 @@ font-converter convert <input> [options]
 **Examples:**
 ```bash
 # Basic conversion
-font-converter convert myFont.woff
+font-converter-cli convert myFont.woff
 
 # With custom output path
-font-converter convert myFont.woff -o ./converted/myFont.ttf
+font-converter-cli convert myFont.woff -o ./converted/myFont.ttf
 
 # With verbose output
-font-converter convert myFont.woff2 --verbose
+font-converter-cli convert myFont.woff2 --verbose
 ```
 
 #### `batch` command
@@ -142,7 +142,7 @@ font-converter convert myFont.woff2 --verbose
 Convert multiple font files in a directory.
 
 ```bash
-font-converter batch <directory> [options]
+font-converter-cli batch <directory> [options]
 ```
 
 **Arguments:**
@@ -157,16 +157,16 @@ font-converter batch <directory> [options]
 **Examples:**
 ```bash
 # Convert all fonts in current directory
-font-converter batch .
+font-converter-cli batch .
 
 # Convert with output directory
-font-converter batch ./source-fonts -o ./converted-fonts
+font-converter-cli batch ./source-fonts -o ./converted-fonts
 
 # Recursive search in subdirectories
-font-converter batch ./fonts --recursive --verbose
+font-converter-cli batch ./fonts --recursive --verbose
 
 # Verbose batch conversion
-font-converter batch ./fonts --verbose
+font-converter-cli batch ./fonts --verbose
 ```
 
 ### Global Options
@@ -179,13 +179,13 @@ font-converter batch ./fonts --verbose
 ### 1. Web Font Migration
 Convert web fonts to TTF for desktop applications:
 ```bash
-font-converter batch ./web-assets/fonts --recursive -o ./desktop-fonts --verbose
+font-converter-cli batch ./web-assets/fonts --recursive -o ./desktop-fonts --verbose
 ```
 
 ### 2. Development Workflow
 Convert downloaded fonts for local development:
 ```bash
-font-converter convert downloaded-font.woff2 -o ./src/assets/fonts/font.ttf
+font-converter-cli convert downloaded-font.woff2 -o ./src/assets/fonts/font.ttf
 ```
 
 ### 3. Font Library Organization
@@ -202,17 +202,17 @@ Process complex font directory structures:
 # └── ...
 
 # Convert all with preserved structure:
-font-converter batch ./fonts --recursive -o ./converted-fonts
+font-converter-cli batch ./fonts --recursive -o ./converted-fonts
 ```
 
 ### 4. Selective Conversion
 Convert specific font formats or families:
 ```bash
 # Convert only WOFF files from one family
-font-converter batch ./fonts/poppins/woff -o ./converted
+font-converter-cli batch ./fonts/poppins/woff -o ./converted
 
 # Convert only WOFF2 files from one family
-font-converter batch ./fonts/poppins/woff2 -o ./converted
+font-converter-cli batch ./fonts/poppins/woff2 -o ./converted
 ```
 
 ## Supported Formats
@@ -230,11 +230,11 @@ font-converter batch ./fonts/poppins/woff2 -o ./converted
 
 ```bash
 # Convert a WOFF file
-$ font-converter convert OpenSans-Regular.woff
+$ font-converter-cli convert OpenSans-Regular.woff
 ✅ Successfully converted to: OpenSans-Regular.ttf
 
 # Convert with verbose output
-$ font-converter convert OpenSans-Bold.woff2 --verbose
+$ font-converter-cli convert OpenSans-Bold.woff2 --verbose
 Detected format: woff2
 Input file size: 45623 bytes
 Converting WOFF2 to TTF...
@@ -249,7 +249,7 @@ Output file size: 87234 bytes
 
 ```bash
 # Convert all fonts in a directory
-$ font-converter batch ./web-fonts --verbose
+$ font-converter-cli batch ./web-fonts --verbose
 Found 5 font files to convert
 Converting: OpenSans-Regular.woff
 ✅ OpenSans-Regular.woff -> OpenSans-Regular.ttf
@@ -268,7 +268,7 @@ Converting: Roboto-Regular.woff
 
 ```bash
 # Convert fonts from nested directories
-$ font-converter batch ./fonts --recursive --verbose
+$ font-converter-cli batch ./fonts --recursive --verbose
 Recursive mode: searching subdirectories
 Found 78 font files to convert
 Files found in subdirectories:
@@ -291,15 +291,15 @@ The tool provides detailed error messages for various scenarios:
 
 ```bash
 # File not found
-$ font-converter convert nonexistent.woff
+$ font-converter-cli convert nonexistent.woff
 ❌ Conversion failed: Validation failed: File not found: nonexistent.woff
 
 # Invalid format
-$ font-converter convert document.pdf
+$ font-converter-cli convert document.pdf
 ❌ Conversion failed: Validation failed: Unsupported file extension: .pdf. Supported formats: .woff, .woff2
 
 # Permission denied
-$ font-converter convert protected.woff -o /system/fonts/
+$ font-converter-cli convert protected.woff -o /system/fonts/
 ❌ Conversion failed: Validation failed: Permission denied: cannot write to /system/fonts/
 ```
 

@@ -34,7 +34,7 @@ Enhancement suggestions are welcome! Please provide:
 
 1. **Fork and clone the repository**
    ```bash
-   git clone https://github.com/yourusername/font-converter-cli.git
+   git clone https://github.com/princevish/font-converter-cli.git
    cd font-converter-cli
    ```
 

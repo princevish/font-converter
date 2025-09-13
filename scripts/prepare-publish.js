@@ -36,7 +36,7 @@ try {
   
   // Check if name is scoped (recommended for npm packages)
   if (!packageJson.name.startsWith('@')) {
-    console.warn('⚠️  Package name is not scoped. Consider using @yourorg/package-name format');
+    console.warn('⚠️  Package name is not scoped. Consider using @princevish/package-name format');
   }
   
   console.log(`✅ Package: ${packageJson.name}@${packageJson.version}`);
@@ -118,7 +118,7 @@ console.log('1. Update version: npm version patch|minor|major');
 console.log('2. Create git tag: git tag v1.0.0');
 console.log('3. Push changes: git push && git push --tags');
 console.log('4. Publish to npm: npm publish --access public');
-console.log('5. Verify installation: npm install -g @yourorg/font-converter-cli');
+console.log('5. Verify installation: npm install -g @princevish/font-converter-cli');
 
 console.log('\n💡 Tips:');
 console.log('- Use "npm publish --dry-run" to test before actual publishing');

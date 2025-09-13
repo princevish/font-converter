@@ -84,7 +84,7 @@ function testPackageJson() {
     throw new Error(`Missing package.json fields: ${missingFields.join(', ')}`);
   }
   
-  if (!packageJson.bin['font-converter']) {
+  if (!packageJson.bin['font-converter-cli']) {
     throw new Error('Missing bin configuration for font-converter');
   }
   

@@ -12,7 +12,7 @@ All checks passed successfully:
 
 ### 1. Update Package Info
 Edit `package.json` and replace:
-- `@yourorg` → your npm organization
+- `@princevish` → your npm organization
 - Author details (name, email, GitHub)
 - Repository URLs
 
@@ -34,13 +34,13 @@ npm publish --access public
 
 ### 5. Verify
 ```bash
-npm install -g @yourorg/font-converter-cli
-font-converter --help
+npm install -g @princevish/font-converter-cli
+font-converter-cli --help
 ```
 
 ## Important Notes
 
-- Package name: `@yourorg/font-converter-cli` (change yourorg)
+- Package name: `@princevish/font-converter-cli` (change princevish)
 - Use `--access public` for scoped packages
 - Files included: bin/, src/, examples/, README.md, LICENSE
 - Version: 1.0.0 (ready to publish)

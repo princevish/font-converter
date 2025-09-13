@@ -5,7 +5,7 @@ const path = require('path');
 const { convertFont } = require('../src/converter');
 
 program
-  .name('font-converter')
+  .name('font-converter-cli')
   .description('CLI tool to convert WOFF and WOFF2 fonts to TTF format')
   .version('1.0.0');
 

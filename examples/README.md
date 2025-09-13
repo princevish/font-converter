@@ -36,19 +36,19 @@ To test the converter, you'll need some sample WOFF or WOFF2 files. You can:
 
 ```bash
 # If you have a WOFF or WOFF2 file
-font-converter convert your-font.woff --verbose
+font-converter-cli convert your-font.woff --verbose
 
 # For batch testing
 mkdir test-fonts
 # Put your WOFF/WOFF2 files in test-fonts/
-font-converter batch test-fonts --verbose
+font-converter-cli batch test-fonts --verbose
 ```
 
 ## Example Outputs
 
 ### Successful Conversion
 ```
-$ font-converter convert OpenSans-Regular.woff --verbose
+$ font-converter-cli convert OpenSans-Regular.woff --verbose
 Detected format: woff
 Input file size: 23456 bytes
 Converting WOFF to TTF...
@@ -61,7 +61,7 @@ Output file size: 45678 bytes
 
 ### Batch Conversion
 ```
-$ font-converter batch ./fonts --verbose
+$ font-converter-cli batch ./fonts --verbose
 Found 3 font files to convert
 Converting: font1.woff
 ✅ font1.woff -> font1.ttf
@@ -74,6 +74,6 @@ Converting: font3.woff
 
 ### Error Example
 ```
-$ font-converter convert invalid.txt
+$ font-converter-cli convert invalid.txt
 ❌ Conversion failed: Validation failed: Unsupported file extension: .txt. Supported formats: .woff, .woff2
 ```
